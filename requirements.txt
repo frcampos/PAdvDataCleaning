@@ -1,0 +1,18 @@
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# Análise estatística
+scipy>=1.10.0
+
+# Validação de dados 
+# pydantic>=2.0.0
+
+# Geração de relatórios
+python-docx>=0.8.11
+
+# Utilidades
+configparser>=5.3.0
+
+# Plugin de validação de datas
+python-dateutil>=2.8.0
