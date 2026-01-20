@@ -1,0 +1,258 @@
+2025-12-09 12:52:34,243 - INFO - 🚀 Iniciando processamento de dados...
+2025-12-09 12:52:34,780 - INFO - Dados carregados: 399 registos, 52 colunas.
+2025-12-09 12:52:34,782 - INFO - Normalização de colunas efetuada: id, fonte, escola, form_acad_mae, form_acad_pai, escalao_ase, ano, turma, data_de_nascimento, processo_master, sexo, idade, ai_semestre, problematica, medidas_universais, mu_a_diferenciacao_pedagogica, mu_b_acomodacoes_curriculares, mu_cenriquecim_curricular, mu_d_promocao_do_comp__pro__social, mu_e_intervencao_com_foco_academico_ou_comport, medidas_seletivas, ms_a_percursos_curriculares_diferenciados, ms_b_acns, ms_c_apoio_psicopedagogico, ms_d_antecipacao_e_reforco_das_aprendizagens, ms_e_apoio_tutorial, medidas_adicionais, ma_a_freq_do_ano_de_escolaridd_por_disciplinas, ma_b_acs, ma_c_pit, ma_d_desenv_de_metod_e_estrat_de_ensino_estrut, ma_e_desenv_de_compet_autom_pessoal_e_social, adapprocde_aval_arto28, 28_a__a_diversificacao_dos_instrumentos_de_recolha_de_informacao_tais_como_inqueritos_entrevistas_registos_video_ou_audio, 28_b_os_enunciados_em_formatos_acessiveis_nomeadamente_braille_tabelas_e_mapas_em_relevo_daisy_digital, 28c_a_interpretacao_em_lgp, 28_d_a_utilizacao_de_produtos_de_apoio, 28_e_o_tempo_suplementar_para_realizacao_da_prova, 28_f_a_transcricao_das_respostas, 28_g_a_leitura_de_enunciados, 28_h_a_utilizacao_de_sala_separada, 28_i_as_pausas_vigiadas, 28_j_o_codigo_de_identificacao_de_cores_nos_enunciados, red_turma, ficha_a, terapias, terapia_da_fala, terapia_ocupacional, psicomotricidade, fisioterapia, psicologia, plnm
+2025-12-09 12:52:34,797 - INFO - ============================================================
+2025-12-09 12:52:34,797 - INFO - APLICANDO SUBSTITUIÇÕES CONFIGURADAS
+2025-12-09 12:52:34,797 - INFO - ============================================================
+2025-12-09 12:52:34,797 - INFO - 
+📋 Coluna 3 ('escola'): Aplicando 11 substituições
+2025-12-09 12:52:34,802 - INFO -   ✓ '<vazio>' → 'Outro': 1 registos
+2025-12-09 12:52:34,803 - INFO - 
+📋 Coluna 5 ('form_acad_pai'): Aplicando 22 substituições
+2025-12-09 12:52:34,806 - INFO -   ✓ '<vazio>' → '0': 1 registos
+2025-12-09 12:52:34,809 - INFO - 
+✅ Substituições concluídas em 2 colunas
+2025-12-09 12:52:34,809 - INFO - ============================================================
+2025-12-09 12:52:34,809 - INFO - IMPUTAÇÃO CIENTÍFICA DE VALORES EM FALTA
+2025-12-09 12:52:34,809 - INFO - ============================================================
+2025-12-09 12:52:34,810 - INFO - 
+📊 Coluna 1 ('id'): 1 valores em falta (0.3%)
+2025-12-09 12:52:34,811 - INFO -   ✓ Método: média (distribuição normal) | Valor: 199.5
+2025-12-09 12:52:34,811 - INFO - 
+📊 Coluna 2 ('fonte'): 1 valores em falta (0.3%)
+2025-12-09 12:52:34,814 - INFO -   ✓ Método: moda ('MEDI' é dominante) | Valor: MEDI
+2025-12-09 12:52:34,814 - INFO - 
+📊 Coluna 4 ('form_acad_mae'): 1 valores em falta (0.3%)
+2025-12-09 12:52:34,815 - CRITICAL - 
+❌ ERRO CRÍTICO: Cannot convert ['Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Outra' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Básico (2º ciclo)'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Sem Habilitações'
+ 'Mestrado' 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Sem Habilitações'
+ 'Secundário' 'Licenciatura' 'Sem Habilitações' 'Formação Desconhecida'
+ 'Licenciatura' 'Secundário' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações' 'Licenciatura'
+ 'Básico (3º ciclo)' 'Secundário' 'Licenciatura' 'Secundário'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Licenciatura' 'Básico (3º ciclo)'
+ 'Secundário' 'Licenciatura' 'Básico (3º ciclo)' 'Outra'
+ 'Básico (2º ciclo)' 'Outra' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Secundário' 'Básico (3º ciclo)' 'Formação Desconhecida'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Sem Habilitações' 'Mestrado'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Básico (3º ciclo)' 'Secundário'
+ 'Secundário' 'Sem Habilitações' 'Secundário' 'Secundário' 'Licenciatura'
+ 'Outra' 'Secundário' 'Sem Habilitações' 'Secundário' 'Pós-graduação'
+ 'Licenciatura' 'Licenciatura' 'Básico (1º ciclo)' 'Mestrado'
+ 'Licenciatura' 'Secundário' 'Básico (3º ciclo)' 'Básico (1º ciclo)'
+ 'Secundário' 'Outra' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Licenciatura'
+ 'Licenciatura' 'Licenciatura' 'Outra' 'Básico (3º ciclo)'
+ 'Sem Habilitações' 'Básico (2º ciclo)' 'Secundário' 'Secundário'
+ 'Licenciatura' 'Secundário' 'Outra' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Licenciatura' 'Secundário'
+ 'Secundário' 'Sem Habilitações' 'Secundário' 'Licenciatura'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Sem Habilitações'
+ 'Básico (3º ciclo)' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Sem Habilitações'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Sem Habilitações' 'Básico (2º ciclo)' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Formação Desconhecida' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Bacharelato' 'Básico (3º ciclo)' 'Secundário'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Sem Habilitações' 'Secundário'
+ 'Sem Habilitações' 'Bacharelato' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Secundário' 'Secundário'
+ 'Sem Habilitações' 'Outra' 'Formação Desconhecida'
+ 'Formação Desconhecida' 'Básico (2º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Básico (2º ciclo)' 'Secundário' 'Sem Habilitações'
+ 'Secundário' 'Secundário' 'Secundário' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Básico (2º ciclo)' 'Secundário' 'Secundário'
+ 'Secundário' 'Básico (3º ciclo)' 'Secundário' 'Básico (3º ciclo)'
+ 'Secundário' 'Sem Habilitações' 'Básico (2º ciclo)' 'Básico (2º ciclo)'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Licenciatura'
+ 'Sem Habilitações' 'Secundário' 'Secundário' 'Sem Habilitações'
+ 'Sem Habilitações' 'Bacharelato' 'Secundário' 'Sem Habilitações'
+ 'Sem Habilitações' 'Licenciatura' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Formação Desconhecida' 'Outra' 'Secundário'
+ 'Secundário' 'Licenciatura' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Secundário' 'Secundário' 'Secundário' 'Licenciatura' 'Secundário'
+ 'Secundário' 'Secundário' 'Secundário' 'Formação Desconhecida'
+ 'Secundário' 'Secundário' 'Básico (3º ciclo)' 'Secundário'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Básico (3º ciclo)' 'Secundário'
+ 'Secundário' 'Formação Desconhecida' 'Básico (3º ciclo)' 'Secundário'
+ 'Formação Desconhecida' 'Básico (3º ciclo)' 'Formação Desconhecida'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Básico (2º ciclo)' 'Sem Habilitações'
+ 'Sem Habilitações' 'Básico (2º ciclo)' 'Licenciatura' 'Sem Habilitações'
+ 'Secundário' 'Licenciatura' 'Formação Desconhecida' 'Secundário'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Secundário' 'Básico (1º ciclo)' 'Formação Desconhecida'
+ 'Sem Habilitações' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Formação Desconhecida' 'Licenciatura' 'Secundário'
+ 'Mestrado' 'Licenciatura' 'Secundário' 'Mestrado' 'Licenciatura'
+ 'Básico (2º ciclo)' 'Secundário' 'Básico (3º ciclo)' 'Licenciatura'
+ 'Licenciatura' 'Secundário' 'Licenciatura' 'Básico (3º ciclo)'
+ 'Secundário' 'Licenciatura' 'Básico (3º ciclo)' 'Básico (1º ciclo)'
+ 'Básico (3º ciclo)' 'Básico (3º ciclo)' 'Secundário' 'Outra'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Licenciatura' 'Secundário'
+ 'Licenciatura' 'Básico (2º ciclo)' 'Básico (2º ciclo)'
+ 'Básico (2º ciclo)' 'Outra' 'Básico (1º ciclo)' 'Bacharelato'
+ 'Licenciatura' 'Básico (2º ciclo)' 'Secundário' 'Licenciatura'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Básico (3º ciclo)' 'Secundário'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Básico (3º ciclo)' 'Licenciatura'
+ 'Secundário' 'Secundário' 'Licenciatura' 'Secundário' 'Mestrado'
+ 'Secundário' 'Secundário' 'Licenciatura' 'Licenciatura'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Secundário' 'Básico (3º ciclo)' 'Secundário'
+ 'Secundário' 'Formação Desconhecida' 'Básico (2º ciclo)' 'Secundário'
+ 'Secundário' 'Básico (3º ciclo)' 'Secundário' 'Básico (1º ciclo)'
+ 'Pós-graduação' 'Básico (3º ciclo)' 'Secundário' 'Básico (2º ciclo)'
+ 'Outra' 'Formação Desconhecida' 'Secundário' 'Secundário'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Secundário' 'Secundário' 'Secundário' 'Licenciatura' 'Outra'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Pós-graduação' 'Licenciatura'
+ 'Mestrado' 'Básico (3º ciclo)' 'Licenciatura' 'Pós-graduação' 'Outra'
+ 'Secundário' 'Licenciatura' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Secundário' 'Básico (2º ciclo)' 'Licenciatura' 'Secundário' 'Secundário'
+ 'Secundário' 'Sem Habilitações' 'Outra' 'Secundário' 'Básico (2º ciclo)'
+ 'Licenciatura' 'Básico (3º ciclo)' 'Básico (3º ciclo)' 'Licenciatura'
+ 'Secundário' 'Secundário' 'Secundário' 'Outra' 'Licenciatura'
+ 'Básico (2º ciclo)' 'Secundário' 'Licenciatura' 'Secundário' nan] to numeric
+Traceback (most recent call last):
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\main.py", line 871, in main
+    df_imputed, imputation_log = scientific_imputation(df_substituted, config_manager)
+                                 ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\main.py", line 337, in scientific_imputation
+    fill_value = apply_custom_imputation(df_result[col], custom_method)
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\main.py", line 366, in apply_custom_imputation
+    return series.median()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\.venv\Lib\site-packages\pandas\core\series.py", line 6580, in median
+    return NDFrame.median(self, axis, skipna, numeric_only, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\.venv\Lib\site-packages\pandas\core\generic.py", line 12496, in median
+    return self._stat_function(
+           ~~~~~~~~~~~~~~~~~~~^
+        "median", nanops.nanmedian, axis, skipna, numeric_only, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\.venv\Lib\site-packages\pandas\core\generic.py", line 12442, in _stat_function
+    return self._reduce(
+           ~~~~~~~~~~~~^
+        func, name=name, axis=axis, skipna=skipna, numeric_only=numeric_only
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\.venv\Lib\site-packages\pandas\core\series.py", line 6478, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\.venv\Lib\site-packages\pandas\core\nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "C:\Users\fcampos\PycharmPAdvDataCleaning\.venv\Lib\site-packages\pandas\core\nanops.py", line 787, in nanmedian
+    raise TypeError(f"Cannot convert {values} to numeric")
+TypeError: Cannot convert ['Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Outra' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Básico (2º ciclo)'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Sem Habilitações'
+ 'Mestrado' 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Sem Habilitações'
+ 'Secundário' 'Licenciatura' 'Sem Habilitações' 'Formação Desconhecida'
+ 'Licenciatura' 'Secundário' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Sem Habilitações' 'Licenciatura'
+ 'Básico (3º ciclo)' 'Secundário' 'Licenciatura' 'Secundário'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Licenciatura' 'Básico (3º ciclo)'
+ 'Secundário' 'Licenciatura' 'Básico (3º ciclo)' 'Outra'
+ 'Básico (2º ciclo)' 'Outra' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Secundário' 'Básico (3º ciclo)' 'Formação Desconhecida'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Sem Habilitações' 'Mestrado'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Básico (3º ciclo)' 'Secundário'
+ 'Secundário' 'Sem Habilitações' 'Secundário' 'Secundário' 'Licenciatura'
+ 'Outra' 'Secundário' 'Sem Habilitações' 'Secundário' 'Pós-graduação'
+ 'Licenciatura' 'Licenciatura' 'Básico (1º ciclo)' 'Mestrado'
+ 'Licenciatura' 'Secundário' 'Básico (3º ciclo)' 'Básico (1º ciclo)'
+ 'Secundário' 'Outra' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Licenciatura'
+ 'Licenciatura' 'Licenciatura' 'Outra' 'Básico (3º ciclo)'
+ 'Sem Habilitações' 'Básico (2º ciclo)' 'Secundário' 'Secundário'
+ 'Licenciatura' 'Secundário' 'Outra' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Licenciatura' 'Secundário'
+ 'Secundário' 'Sem Habilitações' 'Secundário' 'Licenciatura'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Sem Habilitações'
+ 'Sem Habilitações' 'Sem Habilitações' 'Secundário' 'Sem Habilitações'
+ 'Básico (3º ciclo)' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Sem Habilitações'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Sem Habilitações' 'Básico (2º ciclo)' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Formação Desconhecida' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Bacharelato' 'Básico (3º ciclo)' 'Secundário'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Sem Habilitações' 'Secundário'
+ 'Sem Habilitações' 'Bacharelato' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Secundário' 'Secundário'
+ 'Sem Habilitações' 'Outra' 'Formação Desconhecida'
+ 'Formação Desconhecida' 'Básico (2º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Básico (2º ciclo)' 'Secundário' 'Sem Habilitações'
+ 'Secundário' 'Secundário' 'Secundário' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Básico (2º ciclo)' 'Secundário' 'Secundário'
+ 'Secundário' 'Básico (3º ciclo)' 'Secundário' 'Básico (3º ciclo)'
+ 'Secundário' 'Sem Habilitações' 'Básico (2º ciclo)' 'Básico (2º ciclo)'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Licenciatura'
+ 'Sem Habilitações' 'Secundário' 'Secundário' 'Sem Habilitações'
+ 'Sem Habilitações' 'Bacharelato' 'Secundário' 'Sem Habilitações'
+ 'Sem Habilitações' 'Licenciatura' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Formação Desconhecida' 'Outra' 'Secundário'
+ 'Secundário' 'Licenciatura' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Secundário' 'Secundário' 'Secundário' 'Licenciatura' 'Secundário'
+ 'Secundário' 'Secundário' 'Secundário' 'Formação Desconhecida'
+ 'Secundário' 'Secundário' 'Básico (3º ciclo)' 'Secundário'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Básico (3º ciclo)' 'Secundário'
+ 'Secundário' 'Formação Desconhecida' 'Básico (3º ciclo)' 'Secundário'
+ 'Formação Desconhecida' 'Básico (3º ciclo)' 'Formação Desconhecida'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Básico (2º ciclo)' 'Sem Habilitações'
+ 'Sem Habilitações' 'Básico (2º ciclo)' 'Licenciatura' 'Sem Habilitações'
+ 'Secundário' 'Licenciatura' 'Formação Desconhecida' 'Secundário'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Secundário' 'Básico (1º ciclo)' 'Formação Desconhecida'
+ 'Sem Habilitações' 'Básico (3º ciclo)' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Formação Desconhecida' 'Licenciatura' 'Secundário'
+ 'Mestrado' 'Licenciatura' 'Secundário' 'Mestrado' 'Licenciatura'
+ 'Básico (2º ciclo)' 'Secundário' 'Básico (3º ciclo)' 'Licenciatura'
+ 'Licenciatura' 'Secundário' 'Licenciatura' 'Básico (3º ciclo)'
+ 'Secundário' 'Licenciatura' 'Básico (3º ciclo)' 'Básico (1º ciclo)'
+ 'Básico (3º ciclo)' 'Básico (3º ciclo)' 'Secundário' 'Outra'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Licenciatura' 'Secundário'
+ 'Licenciatura' 'Básico (2º ciclo)' 'Básico (2º ciclo)'
+ 'Básico (2º ciclo)' 'Outra' 'Básico (1º ciclo)' 'Bacharelato'
+ 'Licenciatura' 'Básico (2º ciclo)' 'Secundário' 'Licenciatura'
+ 'Básico (3º ciclo)' 'Sem Habilitações' 'Básico (3º ciclo)' 'Secundário'
+ 'Básico (3º ciclo)' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Básico (3º ciclo)' 'Licenciatura' 'Básico (3º ciclo)' 'Licenciatura'
+ 'Secundário' 'Secundário' 'Licenciatura' 'Secundário' 'Mestrado'
+ 'Secundário' 'Secundário' 'Licenciatura' 'Licenciatura'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Secundário'
+ 'Básico (3º ciclo)' 'Secundário' 'Básico (3º ciclo)' 'Secundário'
+ 'Secundário' 'Formação Desconhecida' 'Básico (2º ciclo)' 'Secundário'
+ 'Secundário' 'Básico (3º ciclo)' 'Secundário' 'Básico (1º ciclo)'
+ 'Pós-graduação' 'Básico (3º ciclo)' 'Secundário' 'Básico (2º ciclo)'
+ 'Outra' 'Formação Desconhecida' 'Secundário' 'Secundário'
+ 'Sem Habilitações' 'Secundário' 'Sem Habilitações' 'Básico (3º ciclo)'
+ 'Secundário' 'Secundário' 'Secundário' 'Licenciatura' 'Outra'
+ 'Básico (2º ciclo)' 'Básico (3º ciclo)' 'Pós-graduação' 'Licenciatura'
+ 'Mestrado' 'Básico (3º ciclo)' 'Licenciatura' 'Pós-graduação' 'Outra'
+ 'Secundário' 'Licenciatura' 'Secundário' 'Secundário' 'Básico (3º ciclo)'
+ 'Secundário' 'Básico (2º ciclo)' 'Licenciatura' 'Secundário' 'Secundário'
+ 'Secundário' 'Sem Habilitações' 'Outra' 'Secundário' 'Básico (2º ciclo)'
+ 'Licenciatura' 'Básico (3º ciclo)' 'Básico (3º ciclo)' 'Licenciatura'
+ 'Secundário' 'Secundário' 'Secundário' 'Outra' 'Licenciatura'
+ 'Básico (2º ciclo)' 'Secundário' 'Licenciatura' 'Secundário' nan] to numeric
